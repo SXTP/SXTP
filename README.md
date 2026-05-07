@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm Emre 👋
 
-<!--
-**SXTP/SXTP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Developer with 9+ years of experience building backend systems with .NET.
 
-Here are some ideas to get you started:
+Focused on scalable architectures, API integrations, realtime communication and backend reliability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work revolves around turning business chaos into maintainable systems.
+
+---
+
+## Backend First
+
+I enjoy building:
+
+- High traffic backend services
+- Realtime communication systems
+- WebSocket-based architectures
+- API integrations
+- Distributed systems
+- CRM & business platforms
+- E-commerce infrastructures
+
+---
+
+## Tech Stack
+
+```txt
+Languages      -> C#, JavaScript
+Backend        -> .NET / ASP.NET Core
+Frontend       -> Vue.js / Knockout.js
+Databases      -> PostgreSQL / MSSQL / Redis
+Infrastructure -> Docker / Linux
+Architecture   -> Distributed Systems / Event-Driven Systems
